@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSafe: Think Before You Click</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Hidden checkbox used to toggle Dark / Light Mode with pure CSS -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Toggle light and dark mode" />
+
+  <!-- Main page wrapper so the theme toggle can style everything inside -->
+  <div class="page-wrapper">
+
+    <!-- Subtle animated cyber grid background -->
+    <div class="cyber-grid" aria-hidden="true"></div>
+
+    <!-- 1. STICKY NAVIGATION BAR -->
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="logo">
+          <span class="logo-icon">🛡️</span> Cyber<span>Safe</span>
+        </a>
+
+        <!-- Hidden checkbox for CSS-only mobile menu -->
+        <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Toggle navigation menu" />
+        <label for="menu-toggle" class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <ul>
+            <li><a href="#threats">Threats</a></li>
+            <li><a href="#spot-scam">Spot the Scam</a></li>
+            <li><a href="#passwords">Passwords</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#checklist">Checklist</a></li>
+            <li><a href="#help">Get Help</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <!-- Dark / Light Mode Switch -->
+        <label for="theme-toggle" class="theme-switch" title="Switch Light or Dark Mode">
+          <span class="icon-moon">🌙</span>
+          <span class="switch-ball"></span>
+          <span class="icon-sun">☀️</span>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. HERO SECTION -->
+      <section id="home" class="hero">
+        <div class="container hero-content">
+          <!-- Animated CSS Shield -->
+          <div class="shield-wrapper" aria-hidden="true">
+            <div class="shield-glow"></div>
+            <div class="shield">
+              <div class="shield-lock"></div>
+            </div>
+          </div>
+
+          <p class="badge">Student Online Safety Guide</p>
+          <h1 class="typing-title">Think Before You Click.</h1>
+          <p class="hero-subtitle">
+            Scammers, fake links, and sneaky messages are everywhere online.
+            Learn simple habits to protect your accounts, money, and privacy.
+          </p>
+          <a href="#threats" class="btn btn-primary">Start Learning ↓</a>
+        </div>
+      </section>
+
+      <!-- 3. FLIP CARDS: 6 ONLINE THREATS -->
+      <section id="threats" class="section">
+        <div class="container">
+          <h2 class="section-title">6 Common Online <span>Threats</span></h2>
+          <p class="section-subtitle">Hover over (or tap/focus) each card to flip it and learn how to stay safe.</p>
+
+          <div class="cards-grid">
+            <!-- Card 1: Phishing -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">🎣</div>
+                  <h3>Phishing</h3>
+                  <p>Fake messages that try to trick you into clicking a bad link.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Stay Safe from Phishing</h3>
+                  <p>Check the sender's real email address. Never click urgent links promising free prizes or threatening to close your account.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Weak Passwords -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">🔓</div>
+                  <h3>Weak Passwords</h3>
+                  <p>Simple passwords like "123456" or your birthday are easy to guess.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Use Strong Passphrases</h3>
+                  <p>Use 12+ characters with random words, numbers, and symbols. Never reuse the same password on different apps.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Malware -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">🦠</div>
+                  <h3>Malware</h3>
+                  <p>Harmful software hidden in free game cracks, unknown apps, or files.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Block Malware</h3>
+                  <p>Download apps only from official stores like Google Play or the App Store. Keep your phone and computer updated.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: OTP Scams -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">🔢</div>
+                  <h3>OTP Scams</h3>
+                  <p>Callers pretend to be bank staff or delivery agents asking for your code.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Protect Your OTP</h3>
+                  <p>A One-Time Password (OTP) is a secret key. Never share it with anyone on a phone call, SMS, or WhatsApp.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5: Fake Websites -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">🕸️</div>
+                  <h3>Fake Websites</h3>
+                  <p>Copycat sites made to look like real shopping or school login pages.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Spot Fake Sites</h3>
+                  <p>Look closely at the spelling of the website URL (e.g. <em>amaz0n-deals.xyz</em> is fake). Check for HTTPS before entering details.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6: Public Wi-Fi Risks -->
+            <div class="flip-card" tabindex="0">
+              <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                  <div class="card-icon">📶</div>
+                  <h3>Public Wi-Fi Risks</h3>
+                  <p>Free Wi-Fi at cafes or malls can let strangers peek at your data.</p>
+                  <span class="flip-hint">Flip for safety tip ↻</span>
+                </div>
+                <div class="flip-card-back glass-card">
+                  <h3>Browse Safely on Wi-Fi</h3>
+                  <p>Avoid online banking, shopping, or logging into sensitive accounts on public Wi-Fi. Use mobile data instead.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SPOT THE SCAM GAME (CSS RADIO BUTTONS) -->
+      <section id="spot-scam" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Spot the <span>Scam</span></h2>
+          <p class="section-subtitle">Read each message below and pick whether it is <strong>Safe</strong> or a <strong>Scam</strong> to see the explanation.</p>
+
+          <div class="scam-grid">
+            <!-- Message 1 -->
+            <article class="glass-card scam-card">
+              <div class="message-bubble">
+                <span class="msg-sender">SMS from: +91-98XXX-XXXXX</span>
+                <p>"CONGRATS!! You won a FREE iPhone 16 in our student lucky draw! Click http://free-iphone-claim.xyz and pay ₹99 shipping now!"</p>
+              </div>
+              <div class="scam-choices">
+                <input type="radio" name="scam1" id="scam1-safe" class="choice-radio" />
+                <label for="scam1-safe" class="choice-btn">✅ Safe</label>
+
+                <input type="radio" name="scam1" id="scam1-scam" class="choice-radio" />
+                <label for="scam1-scam" class="choice-btn">🚨 Scam</label>
+
+                <div class="feedback feedback-wrong">
+                  <strong>Not quite! This is a SCAM.</strong> If you have to pay money to claim a "free" prize, or click a weird link, it is a trap.
+                </div>
+                <div class="feedback feedback-right">
+                  <strong>Correct! This is a SCAM.</strong> Too-good-to-be-true prizes, urgency, and strange links are classic phishing signs.
+                </div>
+              </div>
+            </article>
+
+            <!-- Message 2 -->
+            <article class="glass-card scam-card">
+              <div class="message-bubble">
+                <span class="msg-sender">School Notice Board / Official App</span>
+                <p>"Reminder: Our Science Lab project is due this Friday. Please submit your printed report to Room 204 during period 3."</p>
+              </div>
+              <div class="scam-choices">
+                <input type="radio" name="scam2" id="scam2-safe" class="choice-radio" />
+                <label for="scam2-safe" class="choice-btn">✅ Safe</label>
+
+                <input type="radio" name="scam2" id="scam2-scam" class="choice-radio" />
+                <label for="scam2-scam" class="choice-btn">🚨 Scam</label>
+
+                <div class="feedback feedback-right">
+                  <strong>Correct! This is SAFE.</strong> It comes from an official school source and does not ask for passwords, money, or shady links.
+                </div>
+                <div class="feedback feedback-wrong">
+                  <strong>Actually, this is SAFE.</strong> It's a normal school reminder with no links, no urgency traps, and no request for personal info.
+                </div>
+              </div>
+            </article>
+
+            <!-- Message 3 -->
+            <article class="glass-card scam-card">
+              <div class="message-bubble">
+                <span class="msg-sender">WhatsApp from: Unknown Number</span>
+                <p>"Hi, I sent a 6-digit verification code to your phone by mistake. Can you please send it back to me quickly? It's an emergency!"</p>
+              </div>
+              <div class="scam-choices">
+                <input type="radio" name="scam3" id="scam3-safe" class="choice-radio" />
+                <label for="scam3-safe" class="choice-btn">✅ Safe</label>
+
+                <input type="radio" name="scam3" id="scam3-scam" class="choice-radio" />
+                <label for="scam3-scam" class="choice-btn">🚨 Scam</label>
+
+                <div class="feedback feedback-wrong">
+                  <strong>Careful! This is a SCAM.</strong> The stranger is trying to hijack your WhatsApp or bank account using your OTP.
+                </div>
+                <div class="feedback feedback-right">
+                  <strong>Spot on! This is a SCAM.</strong> Never share a 6-digit OTP code, even if the person begs or says it's a mistake.
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PASSWORD TIPS -->
+      <section id="passwords" class="section">
+        <div class="container">
+          <h2 class="section-title">Password <span>Tips</span></h2>
+          <p class="section-subtitle">
+            Never type your real password into random websites. Instead, use these examples to learn how strong passphrases work.
+          </p>
+
+          <div class="two-col">
+            <div class="glass-card password-box weak-box">
+              <h3>❌ Weak Passwords</h3>
+              <p>Hackers can guess these in less than a second:</p>
+              <ul class="pw-list">
+                <li><code>12345678</code> <span>(Common number pattern)</span></li>
+                <li><code>password123</code> <span>(Most guessed word)</span></li>
+                <li><code>rohan2010</code> <span>(Name + birth year)</span></li>
+                <li><code>qwertyuiop</code> <span>(Keyboard row)</span></li>
+              </ul>
+            </div>
+
+            <div class="glass-card password-box strong-box">
+              <h3>✅ Strong Passphrases</h3>
+              <p>Combine random words, numbers, and symbols:</p>
+              <ul class="pw-list">
+                <li><code>Blue!Tiger#Eats9Mangoes</code></li>
+                <li><code>Guitar$Rain_Walk2026!</code></li>
+                <li><code>Purple*Rocket+Moon42</code></li>
+                <li><code>Crunchy@Toast_Sky77!</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="glass-card tip-strip">
+            <strong>Pro Tip:</strong> Turn on <strong>Two-Factor Authentication (2FA)</strong> on your email and social media. Even if someone guesses your password, they still can't get in without your phone!
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. 5-QUESTION QUIZ (PURE CSS) -->
+      <section id="quiz" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Quick Safety <span>Quiz</span></h2>
+          <p class="section-subtitle">Test what you learned! Select an answer to see if you are right or wrong.</p>
+
+          <div class="quiz-list">
+            <!-- Q1 -->
+            <div class="glass-card quiz-item">
+              <h3>1. What does OTP stand for?</h3>
+              <div class="quiz-options">
+                <input type="radio" name="q1" id="q1-a" class="q-wrong" />
+                <label for="q1-a">A) Online Text Picture</label>
+
+                <input type="radio" name="q1" id="q1-b" class="q-right" />
+                <label for="q1-b">B) One-Time Password</label>
+
+                <input type="radio" name="q1" id="q1-c" class="q-wrong" />
+                <label for="q1-c">C) Open Transfer Protocol</label>
+
+                <div class="q-msg q-msg-right">✅ Right! An OTP is a temporary secret code used to verify your identity.</div>
+                <div class="q-msg q-msg-wrong">❌ Not quite. The correct answer is <strong>B) One-Time Password</strong>.</div>
+              </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="glass-card quiz-item">
+              <h3>2. Which of these is the strongest password?</h3>
+              <div class="quiz-options">
+                <input type="radio" name="q2" id="q2-a" class="q-wrong" />
+                <label for="q2-a">A) cricket123</label>
+
+                <input type="radio" name="q2" id="q2-b" class="q-wrong" />
+                <label for="q2-b">B) 11223344</label>
+
+                <input type="radio" name="q2" id="q2-c" class="q-right" />
+                <label for="q2-c">C) Green!Panda#Runs88</label>
+
+                <div class="q-msg q-msg-right">✅ Right! Long passphrases with mixed words, symbols, and numbers are hardest to crack.</div>
+                <div class="q-msg q-msg-wrong">❌ Wrong! The strongest choice is <strong>C) Green!Panda#Runs88</strong>.</div>
+              </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="glass-card quiz-item">
+              <h3>3. Someone calls claiming to be from your bank and asks for your PIN. What should you do?</h3>
+              <div class="quiz-options">
+                <input type="radio" name="q3" id="q3-a" class="q-wrong" />
+                <label for="q3-a">A) Share it quickly so your account stays open</label>
+
+                <input type="radio" name="q3" id="q3-b" class="q-right" />
+                <label for="q3-b">B) Hang up and tell a parent or trusted adult</label>
+
+                <input type="radio" name="q3" id="q3-c" class="q-wrong" />
+                <label for="q3-c">C) Text them only the first 2 digits</label>
+
+                <div class="q-msg q-msg-right">✅ Right! Real banks will never call and ask for your PIN or OTP.</div>
+                <div class="q-msg q-msg-wrong">❌ Incorrect. Always <strong>B) Hang up and tell a parent or trusted adult</strong>.</div>
+              </div>
+            </div>
+
+            <!-- Q4 -->
+            <div class="glass-card quiz-item">
+              <h3>4. What is the safest thing to avoid on free public Wi-Fi?</h3>
+              <div class="quiz-options">
+                <input type="radio" name="q4" id="q4-a" class="q-wrong" />
+                <label for="q4-a">A) Checking the weather forecast</label>
+
+                <input type="radio" name="q4" id="q4-b" class="q-wrong" />
+                <label for="q4-b">B) Reading a public news article</label>
+
+                <input type="radio" name="q4" id="q4-c" class="q-right" />
+                <label for="q4-c">C) Online banking and shopping</label>
+
+                <div class="q-msg q-msg-right">✅ Right! Public Wi-Fi is not private, so avoid banking or entering passwords on it.</div>
+                <div class="q-msg q-msg-wrong">❌ Wrong! You should avoid <strong>C) Online banking and shopping</strong> on public Wi-Fi.</div>
+              </div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="glass-card quiz-item">
+              <h3>5. In India, what helpline number should you call immediately to report cyber fraud?</h3>
+              <div class="quiz-options">
+                <input type="radio" name="q5" id="q5-a" class="q-right" />
+                <label for="q5-a">A) 1930</label>
+
+                <input type="radio" name="q5" id="q5-b" class="q-wrong" />
+                <label for="q5-b">B) 108</label>
+
+                <input type="radio" name="q5" id="q5-c" class="q-wrong" />
+                <label for="q5-c">C) 101</label>
+
+                <div class="q-msg q-msg-right">✅ Right! Call <strong>1930</strong> or report online at <strong>cybercrime.gov.in</strong>.</div>
+                <div class="q-msg q-msg-wrong">❌ Not quite. India's cybercrime helpline is <strong>A) 1930</strong>.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. SAFETY CHECKLIST WITH CSS-ONLY PROGRESS BAR -->
+      <section id="checklist" class="section">
+        <div class="container">
+          <h2 class="section-title">My Cyber Safety <span>Checklist</span></h2>
+          <p class="section-subtitle">Check off the habits you follow. Watch your safety bar fill up!</p>
+
+          <!-- Checklist container uses CSS :has() to update the progress bar without JS -->
+          <div class="glass-card checklist-box">
+            <div class="progress-wrapper">
+              <div class="progress-label">
+                <span>Safety Progress</span>
+                <span class="progress-text">Check items below</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="checklist-items">
+              <label class="check-row">
+                <input type="checkbox" class="safety-check" />
+                <span class="custom-check"></span>
+                <span>I use strong, unique passphrases for my important accounts.</span>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox" class="safety-check" />
+                <span class="custom-check"></span>
+                <span>I never share my OTP or passwords with anyone.</span>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox" class="safety-check" />
+                <span class="custom-check"></span>
+                <span>I have Two-Factor Authentication (2FA) turned on.</span>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox" class="safety-check" />
+                <span class="custom-check"></span>
+                <span>I check links and spelling before clicking or logging in.</span>
+              </label>
+
+              <label class="check-row">
+                <input type="checkbox" class="safety-check" />
+                <span class="custom-check"></span>
+                <span>I keep my phone, apps, and browser updated.</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. WHAT TO DO IF YOU ARE SCAMMED -->
+      <section id="help" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">What to Do if You Are <span>Scammed</span></h2>
+          <p class="section-subtitle">Don't panic and don't be embarrassed. Act quickly by following these 4 steps:</p>
+
+          <div class="steps-grid">
+            <div class="glass-card step-card">
+              <div class="step-num">01</div>
+              <h3>Contact Your Bank</h3>
+              <p>If money was lost or card details were shared, call your bank immediately to block the card or freeze the account.</p>
+            </div>
+
+            <div class="glass-card step-card">
+              <div class="step-num">02</div>
+              <h3>Change Passwords</h3>
+              <p>Immediately update passwords on your email, social media, and banking apps, and turn on 2FA.</p>
+            </div>
+
+            <div class="glass-card step-card">
+              <div class="step-num">03</div>
+              <h3>Tell a Trusted Adult</h3>
+              <p>Talk to your parents, guardian, or a teacher right away. Save screenshots of the chat or scammer's number as proof.</p>
+            </div>
+
+            <div class="glass-card step-card highlight-step">
+              <div class="step-num">04</div>
+              <h3>Report It Officially</h3>
+              <p>In India, call the National Cybercrime Helpline at <strong class="neon-text">1930</strong> immediately or file a report at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer" class="inline-link">cybercrime.gov.in</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. FAQ USING <details> AND <summary> -->
+      <section id="faq" class="section">
+        <div class="container">
+          <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+
+          <div class="faq-list">
+            <details class="glass-card faq-item">
+              <summary>Can I get hacked just by opening an email or text?</summary>
+              <p>Usually no. Reading a plain text message or email is safe. Risk happens when you click a bad link, download an attachment, or enter your personal information on a fake page.</p>
+            </details>
+
+            <details class="glass-card faq-item">
+              <summary>Why shouldn't I use the same password everywhere?</summary>
+              <p>If one small website gets hacked and leaks your password, hackers will try that exact same password on your email, Instagram, and school accounts. Different passwords keep each account separate.</p>
+            </details>
+
+            <details class="glass-card faq-item">
+              <summary>Are "free game coins" or "mod APKs" safe?</summary>
+              <p>Most of them are traps designed to steal your gaming account or install malware on your phone. Always use official app stores.</p>
+            </details>
+
+            <details class="glass-card faq-item">
+              <summary>What if a friend's account sends me a weird link?</summary>
+              <p>Their account might be hacked! Do not click the link. Call or meet your friend in person to ask if they really sent it.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p class="footer-brand">🛡️ CyberSafe: Think Before You Click</p>
+        <p>
+          Created by <strong>Lucky Bansal</strong> | Class: <strong>BTech CSE (AI &amp; ML)</strong>
+        </p>
+        <p>
+          <a href="https://github.com/bansalucky4568-creator" target="_blank" rel="noopener noreferrer" class="footer-link">
+            GitHub Profile (@bansalucky4568-creator) ↗
+          </a>
+        </p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
