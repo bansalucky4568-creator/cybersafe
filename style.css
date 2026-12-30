@@ -1,0 +1,212 @@
+/* Basic Page Setup - Warm Cream & Dark Slate-Green Palette */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #2c2f2d;
+  background-color: #f4f1ea;
+  margin: 0;
+  padding: 0;
+}
+
+/* Centered Container */
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Minimal Centered Header */
+header {
+  background-color: #fffdf9;
+  color: #2f4f4f;
+  padding: 36px 0 20px 0;
+  text-align: center;
+  border-top: 5px solid #2f4f4f;
+  border-bottom: 1px solid #dfd9cc;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  color: #2f4f4f;
+}
+
+header p {
+  margin: 8px 0 20px 0;
+  color: #5c635e;
+  font-size: 16px;
+}
+
+nav {
+  border-top: 1px solid #ece7dc;
+  padding-top: 15px;
+}
+
+nav a {
+  color: #2f4f4f;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 5px 10px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+nav a:hover {
+  background-color: #ece7dc;
+}
+
+/* Sections */
+section {
+  background-color: #fffdf9;
+  margin: 25px 0;
+  padding: 25px;
+  border: 1px solid #dfd9cc;
+  border-radius: 6px;
+}
+
+h2 {
+  color: #2f4f4f;
+  border-bottom: 2px solid #dfd9cc;
+  padding-bottom: 8px;
+  margin-top: 0;
+}
+
+/* Underline only on sub-headings (h3) */
+h3 {
+  color: #2f4f4f;
+  margin-bottom: 6px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Simple Grid for Threats */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background-color: #f9f6f0;
+  padding: 15px;
+  border-radius: 5px;
+  border: 1px solid #e6e0d4;
+  border-left: 4px solid #2f4f4f;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* Simple Table for Spot the Scam */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #dfd9cc;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #ece7dc;
+  color: #2f4f4f;
+}
+
+.safe {
+  color: #235d3a;
+  font-weight: bold;
+}
+
+.scam {
+  color: #8f2d2d;
+  font-weight: bold;
+}
+
+/* Password Comparison Boxes */
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.weak-box {
+  background-color: #faf0ee;
+  border: 1px solid #e6c9c5;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.strong-box {
+  background-color: #eef5f0;
+  border: 1px solid #c6dacb;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+code {
+  background-color: #ece7dc;
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+/* Note / Tip Box */
+.note {
+  background-color: #f4f1ea;
+  border-left: 4px solid #2f4f4f;
+  padding: 12px 15px;
+  margin-top: 15px;
+}
+
+/* Quiz & FAQ items */
+details {
+  background-color: #f9f6f0;
+  border: 1px solid #dfd9cc;
+  border-radius: 4px;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: #2f4f4f;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  margin-bottom: 10px;
+}
+
+/* Links */
+a {
+  color: #2f4f4f;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #5c635e;
+  font-size: 14px;
+  border-top: 1px solid #dfd9cc;
+  background-color: #fffdf9;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #2f4f4f;
+}
